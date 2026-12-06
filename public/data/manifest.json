@@ -1,10 +1,18 @@
 {
-  "snapshot_id": "2026-10-13T11-36-04",
-  "generated_at": "2026-10-13T11:36:04-03:00",
+  "snapshot_id": "2026-12-06T17-46-55",
+  "generated_at": "2026-12-06T17:46:55-03:00",
   "source_repo": "Report Preview",
-  "source_commit": "84fb96cf7",
-  "model_label": "ELITE P10",
+  "source_commit": "b0c03222d",
+  "model_label": "Híbrido Poisson 80% + ST-GAT v5 20%",
   "model_architecture": "Híbrido Poisson 80% + ST-GAT v5 20%",
+  "model_mode": "hybrid",
+  "data_limit": "2026-12-02",
+  "risk_meta_counts": {
+    "alto": 8,
+    "baixo": 3687,
+    "crítico": 9,
+    "moderado": 10
+  },
   "momentum_window_days": 14,
   "regions": [
     "fortaleza",
