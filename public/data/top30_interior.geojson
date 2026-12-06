@@ -706,7 +706,7 @@
           "AREA SEM NOME"
         ],
         "nearby_streets_count": 13,
-        "node_id": 7,
+        "node_id": 8,
         "parent_area": "SOBRAL",
         "parent_risk_level": "crítico",
         "parent_risk_score": 94.7,
@@ -2891,7 +2891,7 @@
           "RUA JOAQUIM DE FIGUEIREDO"
         ],
         "nearby_streets_count": 28,
-        "node_id": 24,
+        "node_id": 35,
         "parent_area": "JUAZEIRO DO NORTE",
         "parent_risk_level": "crítico",
         "parent_risk_score": 68.8,
@@ -3097,6 +3097,133 @@
         "temporal_horizon_days": 14,
         "temporal_reference_date": "2026-12-11",
         "temporal_sample_size": 147
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -41.002909,
+              -3.723766
+            ],
+            [
+              -41.004534,
+              -3.726842
+            ],
+            [
+              -41.004354,
+              -3.726934
+            ],
+            [
+              -41.004424,
+              -3.727086
+            ],
+            [
+              -41.004174,
+              -3.727183
+            ],
+            [
+              -41.00452,
+              -3.727967
+            ],
+            [
+              -41.004014,
+              -3.728166
+            ],
+            [
+              -41.004715,
+              -3.729484
+            ],
+            [
+              -41.004826,
+              -3.729896
+            ],
+            [
+              -41.004706,
+              -3.729972
+            ],
+            [
+              -41.004335,
+              -3.73016
+            ],
+            [
+              -41.003688,
+              -3.730332
+            ],
+            [
+              -41.003109,
+              -3.730491
+            ],
+            [
+              -41.000907,
+              -3.730149
+            ],
+            [
+              -40.999492,
+              -3.727658
+            ],
+            [
+              -41.000018,
+              -3.727283
+            ],
+            [
+              -40.998977,
+              -3.725548
+            ],
+            [
+              -41.000919,
+              -3.72391
+            ],
+            [
+              -41.001249,
+              -3.724357
+            ],
+            [
+              -41.002909,
+              -3.723766
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 19.289,
+        "municipality": "TIANGUA",
+        "name": "Bairro Santo Anônio",
+        "nearby_streets": [
+          "BAIRRO SANTO ANÔNIO",
+          "RUA 13 DE JUNHO",
+          "RUA JOSÉ GOMES DINIZ"
+        ],
+        "nearby_streets_count": 53,
+        "node_id": 38,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 25,
+        "region": "interior",
+        "risk_score": 54.803,
+        "score": 54.803,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
       },
       "type": "Feature"
     },
@@ -3819,6 +3946,248 @@
         "coordinates": [
           [
             [
+              -39.331409,
+              -7.212864
+            ],
+            [
+              -39.331004,
+              -7.214848
+            ],
+            [
+              -39.331143,
+              -7.214869
+            ],
+            [
+              -39.331054,
+              -7.215132
+            ],
+            [
+              -39.331355,
+              -7.215196
+            ],
+            [
+              -39.330969,
+              -7.217463
+            ],
+            [
+              -39.329831,
+              -7.217293
+            ],
+            [
+              -39.329574,
+              -7.218943
+            ],
+            [
+              -39.328651,
+              -7.218826
+            ],
+            [
+              -39.328662,
+              -7.219294
+            ],
+            [
+              -39.328125,
+              -7.219155
+            ],
+            [
+              -39.32819,
+              -7.218613
+            ],
+            [
+              -39.327739,
+              -7.218496
+            ],
+            [
+              -39.328137,
+              -7.216206
+            ],
+            [
+              -39.32642,
+              -7.215961
+            ],
+            [
+              -39.326646,
+              -7.214386
+            ],
+            [
+              -39.327172,
+              -7.211661
+            ],
+            [
+              -39.328395,
+              -7.211821
+            ],
+            [
+              -39.328963,
+              -7.211906
+            ],
+            [
+              -39.329188,
+              -7.212108
+            ],
+            [
+              -39.331184,
+              -7.212832
+            ],
+            [
+              -39.331409,
+              -7.212864
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "JUAZEIRO DO NORTE",
+        "faction": "CV",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 6.078,
+        "municipality": "JUAZEIRO DO NORTE",
+        "name": "Santo Antônio- Juazeiro do Norte",
+        "nearby_streets": [
+          "SANTO ANTÔNIO- JUAZEIRO DO NORTE",
+          "RUA APOLO Ⅺ",
+          "RUA MONSENHOR LIMA"
+        ],
+        "nearby_streets_count": 16,
+        "node_id": 44,
+        "parent_area": "JUAZEIRO DO NORTE",
+        "parent_risk_level": "alto",
+        "parent_risk_score": 61.3,
+        "parent_status": "ALTO",
+        "peak_hour_end": 22,
+        "peak_hour_share": 0.0822,
+        "peak_hour_start": 17,
+        "peak_hours": "Entre 17hs e 22hs",
+        "peak_time_label": "Sexta-feira, entre 17hs e 22hs",
+        "peak_weekday": "Sexta-feira",
+        "peak_weekday_share": 0.1712,
+        "rank": 31,
+        "region": "interior",
+        "risk_score": 53.531,
+        "score": 53.531,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 146
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -40.996237,
+              -3.727727
+            ],
+            [
+              -40.996534,
+              -3.727448
+            ],
+            [
+              -40.997992,
+              -3.726158
+            ],
+            [
+              -40.999323,
+              -3.728406
+            ],
+            [
+              -41.000677,
+              -3.730906
+            ],
+            [
+              -40.99956,
+              -3.731857
+            ],
+            [
+              -40.999957,
+              -3.73221
+            ],
+            [
+              -40.999743,
+              -3.732869
+            ],
+            [
+              -40.999352,
+              -3.732771
+            ],
+            [
+              -40.998602,
+              -3.73239
+            ],
+            [
+              -40.998046,
+              -3.731906
+            ],
+            [
+              -40.996494,
+              -3.730292
+            ],
+            [
+              -40.995823,
+              -3.729592
+            ],
+            [
+              -40.996447,
+              -3.729436
+            ],
+            [
+              -40.996237,
+              -3.727727
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 17.681,
+        "municipality": "TIANGUA",
+        "name": "Cruzeiro",
+        "nearby_streets": [
+          "CRUZEIRO",
+          "AVENIDA LAIR FÉLIX NUNES",
+          "RUA DOCTOR EDIVALDO COELHO MOITA"
+        ],
+        "nearby_streets_count": 57,
+        "node_id": 45,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 32,
+        "region": "interior",
+        "risk_score": 53.134,
+        "score": 53.134,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -39.326315,
               -7.211442
             ],
@@ -4252,7 +4621,7 @@
           "RUA JOSÉ ROMEIRO FEIJOEIRO"
         ],
         "nearby_streets_count": 13,
-        "node_id": 35,
+        "node_id": 48,
         "parent_area": "JUAZEIRO DO NORTE",
         "parent_risk_level": "crítico",
         "parent_risk_score": 68.8,
@@ -4383,7 +4752,7 @@
           "RUA ANA MARIA DUARTE"
         ],
         "nearby_streets_count": 13,
-        "node_id": 36,
+        "node_id": 49,
         "parent_area": "JUAZEIRO DO NORTE",
         "parent_risk_level": "crítico",
         "parent_risk_score": 68.8,
@@ -4403,6 +4772,212 @@
         "temporal_horizon_days": 14,
         "temporal_reference_date": "2026-12-11",
         "temporal_sample_size": 147
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -40.99337,
+              -3.720147
+            ],
+            [
+              -40.994288,
+              -3.720027
+            ],
+            [
+              -40.994505,
+              -3.720301
+            ],
+            [
+              -40.994642,
+              -3.720301
+            ],
+            [
+              -40.996368,
+              -3.723383
+            ],
+            [
+              -40.996076,
+              -3.723548
+            ],
+            [
+              -40.996202,
+              -3.724575
+            ],
+            [
+              -40.99189,
+              -3.724958
+            ],
+            [
+              -40.991471,
+              -3.72195
+            ],
+            [
+              -40.992498,
+              -3.721742
+            ],
+            [
+              -40.992382,
+              -3.720712
+            ],
+            [
+              -40.993425,
+              -3.720547
+            ],
+            [
+              -40.99337,
+              -3.720147
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 17.092,
+        "municipality": "TIANGUA",
+        "name": "Bairro do Csu",
+        "nearby_streets": [
+          "BAIRRO DO CSU",
+          "RUA VEREADOR RAIMUNDO LIMA",
+          "RUA MANOEL LOURENÇO DE VASCONCELOS"
+        ],
+        "nearby_streets_count": 55,
+        "node_id": 50,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 37,
+        "region": "interior",
+        "risk_score": 52.587,
+        "score": 52.587,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -41.006304,
+              -3.733892
+            ],
+            [
+              -41.004889,
+              -3.733677
+            ],
+            [
+              -41.00243,
+              -3.733238
+            ],
+            [
+              -41.000792,
+              -3.730161
+            ],
+            [
+              -41.003109,
+              -3.730491
+            ],
+            [
+              -41.004166,
+              -3.730227
+            ],
+            [
+              -41.004441,
+              -3.730163
+            ],
+            [
+              -41.005131,
+              -3.731646
+            ],
+            [
+              -41.005879,
+              -3.731314
+            ],
+            [
+              -41.006008,
+              -3.731656
+            ],
+            [
+              -41.006136,
+              -3.732105
+            ],
+            [
+              -41.006388,
+              -3.732925
+            ],
+            [
+              -41.005903,
+              -3.73309
+            ],
+            [
+              -41.006241,
+              -3.733628
+            ],
+            [
+              -41.006304,
+              -3.733892
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 16.823,
+        "municipality": "TIANGUA",
+        "name": "Bairro do Estádio",
+        "nearby_streets": [
+          "RUA CORONEL JOÃO DAMASCENO",
+          "RUA DO MEIO",
+          "BAIRRO DO ESTÁDIO"
+        ],
+        "nearby_streets_count": 48,
+        "node_id": 51,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 38,
+        "region": "interior",
+        "risk_score": 52.266,
+        "score": 52.266,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
       },
       "type": "Feature"
     },
@@ -4458,7 +5033,7 @@
           "RUA RENAN CARVALHO"
         ],
         "nearby_streets_count": 8,
-        "node_id": 37,
+        "node_id": 52,
         "parent_area": "JUAZEIRO DO NORTE",
         "parent_risk_level": "crítico",
         "parent_risk_score": 68.8,
@@ -4561,6 +5136,232 @@
         "temporal_horizon_days": 14,
         "temporal_reference_date": "2026-12-11",
         "temporal_sample_size": 147
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -39.3035809,
+              -7.2053496
+            ],
+            [
+              -39.3016926,
+              -7.208117
+            ],
+            [
+              -39.3001048,
+              -7.2105439
+            ],
+            [
+              -39.2990748,
+              -7.2116508
+            ],
+            [
+              -39.2963711,
+              -7.211736
+            ],
+            [
+              -39.2948262,
+              -7.2070952
+            ],
+            [
+              -39.2990748,
+              -7.201688
+            ],
+            [
+              -39.3009201,
+              -7.2032633
+            ],
+            [
+              -39.3035809,
+              -7.2053496
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "JUAZEIRO DO NORTE",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 4.006,
+        "municipality": "JUAZEIRO DO NORTE",
+        "name": "VILA FATIMA",
+        "nearby_streets": [
+          "VILA FATIMA",
+          "AREA SEM NOME",
+          "RUA TEODOMIRO ROCHA"
+        ],
+        "nearby_streets_count": 13,
+        "node_id": 53,
+        "parent_area": "JUAZEIRO DO NORTE",
+        "parent_risk_level": "alto",
+        "parent_risk_score": 61.3,
+        "parent_status": "ALTO",
+        "peak_hour_end": 22,
+        "peak_hour_share": 0.0822,
+        "peak_hour_start": 17,
+        "peak_hours": "Entre 17hs e 22hs",
+        "peak_time_label": "Sexta-feira, entre 17hs e 22hs",
+        "peak_weekday": "Sexta-feira",
+        "peak_weekday_share": 0.1712,
+        "rank": 40,
+        "region": "interior",
+        "risk_score": 52.041,
+        "score": 52.041,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 146
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -41.004754,
+              -3.727882
+            ],
+            [
+              -41.006127,
+              -3.730589
+            ],
+            [
+              -41.006852,
+              -3.731821
+            ],
+            [
+              -41.007097,
+              -3.732424
+            ],
+            [
+              -41.007305,
+              -3.732938
+            ],
+            [
+              -41.007437,
+              -3.732888
+            ],
+            [
+              -41.007494,
+              -3.732975
+            ],
+            [
+              -41.007887,
+              -3.733853
+            ],
+            [
+              -41.007716,
+              -3.7339
+            ],
+            [
+              -41.007678,
+              -3.734155
+            ],
+            [
+              -41.006721,
+              -3.733974
+            ],
+            [
+              -41.006726,
+              -3.73367
+            ],
+            [
+              -41.00659,
+              -3.733302
+            ],
+            [
+              -41.006494,
+              -3.733275
+            ],
+            [
+              -41.006388,
+              -3.732925
+            ],
+            [
+              -41.005879,
+              -3.731314
+            ],
+            [
+              -41.006076,
+              -3.731167
+            ],
+            [
+              -41.00536,
+              -3.729718
+            ],
+            [
+              -41.005024,
+              -3.729799
+            ],
+            [
+              -41.004715,
+              -3.729484
+            ],
+            [
+              -41.004128,
+              -3.728177
+            ],
+            [
+              -41.004678,
+              -3.727983
+            ],
+            [
+              -41.004622,
+              -3.727931
+            ],
+            [
+              -41.004754,
+              -3.727882
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 16.625,
+        "municipality": "TIANGUA",
+        "name": "Rua do Arame",
+        "nearby_streets": [
+          "RUA DO MEIO",
+          "RUA DO ARAME",
+          "RUA CORONEL JOÃO DAMASCENO"
+        ],
+        "nearby_streets_count": 48,
+        "node_id": 54,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 41,
+        "region": "interior",
+        "risk_score": 51.939,
+        "score": 51.939,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
       },
       "type": "Feature"
     },
@@ -5482,6 +6283,208 @@
         "coordinates": [
           [
             [
+              -41.006964,
+              -3.71926
+            ],
+            [
+              -41.006921,
+              -3.720493
+            ],
+            [
+              -41.00626,
+              -3.720818
+            ],
+            [
+              -41.006386,
+              -3.721254
+            ],
+            [
+              -41.005852,
+              -3.721393
+            ],
+            [
+              -41.005764,
+              -3.722227
+            ],
+            [
+              -41.001876,
+              -3.723637
+            ],
+            [
+              -41.000678,
+              -3.722673
+            ],
+            [
+              -40.999194,
+              -3.721915
+            ],
+            [
+              -40.999294,
+              -3.721257
+            ],
+            [
+              -41.000646,
+              -3.721421
+            ],
+            [
+              -41.000777,
+              -3.720528
+            ],
+            [
+              -41.001664,
+              -3.720482
+            ],
+            [
+              -41.003552,
+              -3.720756
+            ],
+            [
+              -41.003675,
+              -3.72085
+            ],
+            [
+              -41.003711,
+              -3.721001
+            ],
+            [
+              -41.004024,
+              -3.721018
+            ],
+            [
+              -41.004444,
+              -3.719371
+            ],
+            [
+              -41.004625,
+              -3.719083
+            ],
+            [
+              -41.006964,
+              -3.71926
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 15.646,
+        "municipality": "TIANGUA",
+        "name": "Por do Sol",
+        "nearby_streets": [
+          "POR DO SOL",
+          "RUA PISTA DE POUSO",
+          "RUA MESSÍAS ÁGUIAR"
+        ],
+        "nearby_streets_count": 52,
+        "node_id": 59,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 46,
+        "region": "interior",
+        "risk_score": 51.251,
+        "score": 51.251,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -40.98987,
+              -3.728934
+            ],
+            [
+              -40.990321,
+              -3.731406
+            ],
+            [
+              -40.988076,
+              -3.731765
+            ],
+            [
+              -40.988058,
+              -3.730864
+            ],
+            [
+              -40.986406,
+              -3.73073
+            ],
+            [
+              -40.986719,
+              -3.729362
+            ],
+            [
+              -40.98987,
+              -3.728934
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "CV",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 15.686,
+        "municipality": "TIANGUA",
+        "name": "Praça",
+        "nearby_streets": [
+          "PRAÇA",
+          "ALTO DO BODE",
+          "RUA ODILON ÁGUIAR"
+        ],
+        "nearby_streets_count": 47,
+        "node_id": 60,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 47,
+        "region": "interior",
+        "risk_score": 51.115,
+        "score": 51.115,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -39.27691,
               -7.195074
             ],
@@ -5880,52 +6883,24 @@
         "coordinates": [
           [
             [
-              -39.312576,
-              -7.300506
+              -39.376844,
+              -7.246674
             ],
             [
-              -39.311374,
-              -7.299655
+              -39.378751,
+              -7.238684
             ],
             [
-              -39.310602,
-              -7.298378
+              -39.379824,
+              -7.23896
             ],
             [
-              -39.309314,
-              -7.296377
+              -39.377928,
+              -7.246936
             ],
             [
-              -39.308971,
-              -7.295398
-            ],
-            [
-              -39.308499,
-              -7.294845
-            ],
-            [
-              -39.305924,
-              -7.293099
-            ],
-            [
-              -39.309056,
-              -7.286246
-            ],
-            [
-              -39.31455,
-              -7.2888
-            ],
-            [
-              -39.316996,
-              -7.283734
-            ],
-            [
-              -39.320343,
-              -7.285522
-            ],
-            [
-              -39.312576,
-              -7.300506
+              -39.376844,
+              -7.246674
             ]
           ]
         ],
@@ -6095,11 +7070,11 @@
         "is_tactical": true,
         "local_street_pressure": 2.623,
         "municipality": "JUAZEIRO DO NORTE",
-        "name": "SÃO JOSÉ X COM JN",
+        "name": "Conj. Barro Branco 1",
         "nearby_streets": [
-          "SÃO JOSÉ X COM JN",
-          "RUA PADRE FREDERICO",
-          "RUA JOÃO AVELINO SOARES"
+          "CONJ. BARRO BRANCO 1",
+          "RUA PEDRO AGOSTINHO DE SOUSA",
+          "RUA 05 ERNANDO RIBEIRO DA CRUZ"
         ],
         "nearby_streets_count": 6,
         "node_id": 54,
@@ -6389,6 +7364,369 @@
         "temporal_horizon_days": 14,
         "temporal_reference_date": "2026-12-11",
         "temporal_sample_size": 147
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -39.3221795,
+              -7.2689781
+            ],
+            [
+              -39.3308913,
+              -7.272852
+            ],
+            [
+              -39.3303763,
+              -7.2739801
+            ],
+            [
+              -39.330033,
+              -7.2782583
+            ],
+            [
+              -39.3294107,
+              -7.2881556
+            ],
+            [
+              -39.328767,
+              -7.2875171
+            ],
+            [
+              -39.3274366,
+              -7.2864955
+            ],
+            [
+              -39.3250334,
+              -7.2850907
+            ],
+            [
+              -39.3224585,
+              -7.2835582
+            ],
+            [
+              -39.321686,
+              -7.28309
+            ],
+            [
+              -39.3218576,
+              -7.2807061
+            ],
+            [
+              -39.3221581,
+              -7.2785776
+            ],
+            [
+              -39.3222439,
+              -7.2762788
+            ],
+            [
+              -39.3222439,
+              -7.2734692
+            ],
+            [
+              -39.3221795,
+              -7.2689781
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "JUAZEIRO DO NORTE",
+        "faction": "CV",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 0.922,
+        "municipality": "JUAZEIRO DO NORTE",
+        "name": "MATA DOS LIMAS",
+        "nearby_streets": [
+          "MATA DOS LIMAS"
+        ],
+        "nearby_streets_count": 1,
+        "node_id": 70,
+        "parent_area": "JUAZEIRO DO NORTE",
+        "parent_risk_level": "alto",
+        "parent_risk_score": 61.3,
+        "parent_status": "ALTO",
+        "peak_hour_end": 22,
+        "peak_hour_share": 0.0822,
+        "peak_hour_start": 17,
+        "peak_hours": "Entre 17hs e 22hs",
+        "peak_time_label": "Sexta-feira, entre 17hs e 22hs",
+        "peak_weekday": "Sexta-feira",
+        "peak_weekday_share": 0.1712,
+        "rank": 57,
+        "region": "interior",
+        "risk_score": 50.322,
+        "score": 50.322,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 146
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -41.007666,
+              -3.72209
+            ],
+            [
+              -41.008244,
+              -3.724136
+            ],
+            [
+              -41.008623,
+              -3.725109
+            ],
+            [
+              -41.008599,
+              -3.725272
+            ],
+            [
+              -41.008266,
+              -3.725524
+            ],
+            [
+              -41.008349,
+              -3.725725
+            ],
+            [
+              -41.008176,
+              -3.72583
+            ],
+            [
+              -41.008418,
+              -3.726468
+            ],
+            [
+              -41.009237,
+              -3.726193
+            ],
+            [
+              -41.009553,
+              -3.72612
+            ],
+            [
+              -41.00996,
+              -3.726162
+            ],
+            [
+              -41.010992,
+              -3.727808
+            ],
+            [
+              -41.008666,
+              -3.728805
+            ],
+            [
+              -41.008986,
+              -3.729455
+            ],
+            [
+              -41.009265,
+              -3.730029
+            ],
+            [
+              -41.009059,
+              -3.730278
+            ],
+            [
+              -41.006702,
+              -3.730997
+            ],
+            [
+              -41.005774,
+              -3.728909
+            ],
+            [
+              -41.002909,
+              -3.723766
+            ],
+            [
+              -41.007666,
+              -3.72209
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "PCC",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 14.167,
+        "municipality": "TIANGUA",
+        "name": "Dom Expedito",
+        "nearby_streets": [
+          "RUA FCº FERNANDES DE LIMA",
+          "DOM EXPEDITO",
+          "TERRA PROMETIDA"
+        ],
+        "nearby_streets_count": 43,
+        "node_id": 71,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 58,
+        "region": "interior",
+        "risk_score": 50.168,
+        "score": 50.168,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -40.988004,
+              -3.722647
+            ],
+            [
+              -40.987988,
+              -3.7232
+            ],
+            [
+              -40.987878,
+              -3.724306
+            ],
+            [
+              -40.987791,
+              -3.724502
+            ],
+            [
+              -40.987607,
+              -3.725315
+            ],
+            [
+              -40.987537,
+              -3.726615
+            ],
+            [
+              -40.987325,
+              -3.726751
+            ],
+            [
+              -40.986941,
+              -3.728394
+            ],
+            [
+              -40.986244,
+              -3.72836
+            ],
+            [
+              -40.985509,
+              -3.728162
+            ],
+            [
+              -40.985444,
+              -3.728516
+            ],
+            [
+              -40.984965,
+              -3.728548
+            ],
+            [
+              -40.984715,
+              -3.728538
+            ],
+            [
+              -40.984854,
+              -3.727958
+            ],
+            [
+              -40.983902,
+              -3.7278
+            ],
+            [
+              -40.98433,
+              -3.725598
+            ],
+            [
+              -40.985807,
+              -3.725404
+            ],
+            [
+              -40.98578,
+              -3.724633
+            ],
+            [
+              -40.984532,
+              -3.724722
+            ],
+            [
+              -40.98477,
+              -3.723258
+            ],
+            [
+              -40.988004,
+              -3.722647
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "bairro": "TIANGUA",
+        "faction": "CV",
+        "generated_at": "2026-11-04T15:46:44.135853",
+        "geometry_type": "Polygon",
+        "is_centroid": false,
+        "is_tactical": true,
+        "local_street_pressure": 14.414,
+        "municipality": "TIANGUA",
+        "name": "Bairro do Ginasio",
+        "nearby_streets": [
+          "BAIRRO DO GINASIO",
+          "CAMPO DO LAURAO",
+          "RUA DOZE DE AGOSTO"
+        ],
+        "nearby_streets_count": 43,
+        "node_id": 72,
+        "parent_area": "TIANGUA",
+        "parent_risk_level": "moderado",
+        "parent_risk_score": 45.9,
+        "parent_status": "MODERADO",
+        "peak_hour_end": 0,
+        "peak_hour_share": 0.0896,
+        "peak_hour_start": 19,
+        "peak_hours": "Entre 19hs e 00hs",
+        "peak_time_label": "Segunda-feira, entre 19hs e 00hs",
+        "peak_weekday": "Segunda-feira",
+        "peak_weekday_share": 0.194,
+        "rank": 59,
+        "region": "interior",
+        "risk_score": 50.074,
+        "score": 50.074,
+        "source_geometry_type": "Polygon",
+        "temporal_horizon_days": 30,
+        "temporal_reference_date": "2026-12-10",
+        "temporal_sample_size": 67
       },
       "type": "Feature"
     },
@@ -16540,420 +17878,48 @@
         "coordinates": [
           [
             [
-              -37.972299,
-              -4.93332
+              -39.721857,
+              -5.133559
             ],
             [
-              -37.972726,
-              -4.933988
+              -39.721396,
+              -5.133634
             ],
             [
-              -37.972967,
-              -4.93386
+              -39.720548,
+              -5.133911
             ],
             [
-              -37.973267,
-              -4.934859
+              -39.720452,
+              -5.133484
             ],
             [
-              -37.973348,
-              -4.934926
+              -39.720012,
+              -5.133612
             ],
             [
-              -37.973932,
-              -4.934509
+              -39.719722,
+              -5.13311
             ],
             [
-              -37.974198,
-              -4.934983
+              -39.719604,
+              -5.132191
             ],
             [
-              -37.974679,
-              -4.934675
+              -39.720913,
+              -5.131999
             ],
             [
-              -37.975089,
-              -4.935069
+              -39.721053,
+              -5.13233
             ],
             [
-              -37.975324,
-              -4.934904
+              -39.721439,
+              -5.132202
             ],
             [
-              -37.975924,
-              -4.935419
-            ],
-            [
-              -37.976492,
-              -4.934992
-            ],
-            [
-              -37.977095,
-              -4.935636
-            ],
-            [
-              -37.976924,
-              -4.935849
-            ],
-            [
-              -37.977258,
-              -4.936214
-            ],
-            [
-              -37.977046,
-              -4.936509
-            ],
-            [
-              -37.977404,
-              -4.936879
-            ],
-            [
-              -37.977833,
-              -4.936406
-            ],
-            [
-              -37.978168,
-              -4.936742
-            ],
-            [
-              -37.97789,
-              -4.937014
-            ],
-            [
-              -37.978321,
-              -4.937361
-            ],
-            [
-              -37.978392,
-              -4.937323
-            ],
-            [
-              -37.978752,
-              -4.937636
-            ],
-            [
-              -37.979182,
-              -4.938038
-            ],
-            [
-              -37.978708,
-              -4.938495
-            ],
-            [
-              -37.978275,
-              -4.938932
-            ],
-            [
-              -37.977837,
-              -4.939367
-            ],
-            [
-              -37.977499,
-              -4.939682
-            ],
-            [
-              -37.977263,
-              -4.939969
-            ],
-            [
-              -37.977058,
-              -4.940266
-            ],
-            [
-              -37.976822,
-              -4.94056
-            ],
-            [
-              -37.976617,
-              -4.940886
-            ],
-            [
-              -37.976307,
-              -4.941355
-            ],
-            [
-              -37.975889,
-              -4.941974
-            ],
-            [
-              -37.975734,
-              -4.94217
-            ],
-            [
-              -37.974667,
-              -4.943052
-            ],
-            [
-              -37.97449,
-              -4.942411
-            ],
-            [
-              -37.974361,
-              -4.942045
-            ],
-            [
-              -37.974155,
-              -4.941608
-            ],
-            [
-              -37.974054,
-              -4.941651
-            ],
-            [
-              -37.973954,
-              -4.941668
-            ],
-            [
-              -37.973864,
-              -4.941638
-            ],
-            [
-              -37.97378,
-              -4.941605
-            ],
-            [
-              -37.973704,
-              -4.941578
-            ],
-            [
-              -37.973474,
-              -4.941564
-            ],
-            [
-              -37.973321,
-              -4.941569
-            ],
-            [
-              -37.973082,
-              -4.94157
-            ],
-            [
-              -37.973007,
-              -4.941572
-            ],
-            [
-              -37.972889,
-              -4.941448
-            ],
-            [
-              -37.972747,
-              -4.941544
-            ],
-            [
-              -37.972656,
-              -4.941517
-            ],
-            [
-              -37.972555,
-              -4.941458
-            ],
-            [
-              -37.97225,
-              -4.941241
-            ],
-            [
-              -37.971952,
-              -4.941015
-            ],
-            [
-              -37.971806,
-              -4.940916
-            ],
-            [
-              -37.971738,
-              -4.940894
-            ],
-            [
-              -37.971642,
-              -4.941019
-            ],
-            [
-              -37.971344,
-              -4.940721
-            ],
-            [
-              -37.971062,
-              -4.940452
-            ],
-            [
-              -37.970614,
-              -4.939987
-            ],
-            [
-              -37.970615,
-              -4.939964
-            ],
-            [
-              -37.970889,
-              -4.939684
-            ],
-            [
-              -37.970796,
-              -4.939596
-            ],
-            [
-              -37.970722,
-              -4.939642
-            ],
-            [
-              -37.970457,
-              -4.939447
-            ],
-            [
-              -37.970013,
-              -4.939178
-            ],
-            [
-              -37.969174,
-              -4.940062
-            ],
-            [
-              -37.968768,
-              -4.939839
-            ],
-            [
-              -37.968093,
-              -4.939479
-            ],
-            [
-              -37.968011,
-              -4.939427
-            ],
-            [
-              -37.968273,
-              -4.938899
-            ],
-            [
-              -37.967811,
-              -4.938627
-            ],
-            [
-              -37.967951,
-              -4.938384
-            ],
-            [
-              -37.967693,
-              -4.93821
-            ],
-            [
-              -37.967747,
-              -4.938074
-            ],
-            [
-              -37.967028,
-              -4.937705
-            ],
-            [
-              -37.966642,
-              -4.937534
-            ],
-            [
-              -37.966728,
-              -4.937316
-            ],
-            [
-              -37.966237,
-              -4.93712
-            ],
-            [
-              -37.96594,
-              -4.937654
-            ],
-            [
-              -37.965736,
-              -4.937542
-            ],
-            [
-              -37.965824,
-              -4.937326
-            ],
-            [
-              -37.96542,
-              -4.937022
-            ],
-            [
-              -37.965481,
-              -4.936905
-            ],
-            [
-              -37.965125,
-              -4.936681
-            ],
-            [
-              -37.965285,
-              -4.936433
-            ],
-            [
-              -37.964668,
-              -4.936048
-            ],
-            [
-              -37.965075,
-              -4.935448
-            ],
-            [
-              -37.965376,
-              -4.935613
-            ],
-            [
-              -37.965671,
-              -4.935225
-            ],
-            [
-              -37.96624,
-              -4.934569
-            ],
-            [
-              -37.966653,
-              -4.934081
-            ],
-            [
-              -37.967044,
-              -4.933576
-            ],
-            [
-              -37.967353,
-              -4.9332
-            ],
-            [
-              -37.967673,
-              -4.932824
-            ],
-            [
-              -37.967865,
-              -4.933031
-            ],
-            [
-              -37.968221,
-              -4.933314
-            ],
-            [
-              -37.96842,
-              -4.933498
-            ],
-            [
-              -37.968601,
-              -4.933354
-            ],
-            [
-              -37.968671,
-              -4.933356
-            ],
-            [
-              -37.970032,
-              -4.935078
-            ],
-            [
-              -37.97129,
-              -4.934142
-            ],
-            [
-              -37.971777,
-              -4.933736
-            ],
-            [
-              -37.972299,
-              -4.93332
+              -39.721857,
+              -5.133559
             ]
           ]
         ],
@@ -18822,13 +19788,13 @@
         "geometry_type": "Polygon",
         "is_centroid": false,
         "is_tactical": true,
-        "local_street_pressure": 4.779,
-        "municipality": "PCC",
-        "name": "VÁRZEA ALEGRE - RUSSAS - PCC",
+        "local_street_pressure": 3.519,
+        "municipality": "BOA VIAGEM",
+        "name": "Bairro Oséas Facundo",
         "nearby_streets": [
-          "VÁRZEA ALEGRE - RUSSAS - PCC",
-          "RUA OCION LOPES DA SILVEIRA",
-          "RUA VASCO DA GAMA"
+          "BAIRRO OSÉAS FACUNDO",
+          "BAIRRO NOSSA SENHORA DE FÁTIMA- BOA VIAGEM",
+          "TIBIAQUARI"
         ],
         "nearby_streets_count": 11,
         "node_id": 139,

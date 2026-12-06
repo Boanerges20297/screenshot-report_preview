@@ -26,6 +26,9 @@ export type SnapshotManifest = {
   source_commit: string
   model_label: string
   model_architecture: string
+  model_mode?: string
+  data_limit?: string | null
+  risk_meta_counts?: Record<string, number>
   momentum_window_days: number
   regions: RegionKey[]
   notes: string
@@ -50,7 +53,20 @@ export type RiskItem = {
   tension_index: number
   status: string
   trend: string
+  trend_validation?: TrendValidation
   summary: string
+}
+
+export type TrendValidation = {
+  status: string
+  direction: string
+  active_days_14: number
+  sample_days: number
+  short_delta_7d: number
+  medium_delta_14d: number
+  long_delta_30d: number
+  window_agreement: number
+  evidence: string
 }
 
 export type TerritoryDetail = {
@@ -67,6 +83,7 @@ export type TerritoryDetail = {
   summary: string
   risk_score: number
   status: string
+  trend_validation?: TrendValidation
 }
 
 export type RiskSnapshot = {
@@ -421,12 +438,13 @@ export async function loadSnapshot(): Promise<SnapshotData> {
 }
 
 export function normalizeLookupName(value: string): string {
-  return value
+  const normalized = value
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/\s+/g, ' ')
     .trim()
     .toUpperCase()
+  return ({ JANGURURSSU: 'JANGURUSSU' } as Record<string, string>)[normalized] ?? normalized
 }
 
 export function buildTerritoryId(region: RegionKey, name: string): string {

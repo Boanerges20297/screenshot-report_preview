@@ -139,6 +139,7 @@ function App() {
   const [showEliteP10, setShowEliteP10] = useState(false)
   const [showCvliPoints, setShowCvliPoints] = useState(false)
   const [showMomentumCloud, setShowMomentumCloud] = useState(false)
+  const [momentumSpeed, setMomentumSpeed] = useState(1)
   const [showEventForm, setShowEventForm] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [theme, setTheme] = useState<'dark' | 'light'>('light')
@@ -460,6 +461,9 @@ function App() {
             Commit {snapshot.manifest.source_commit} · {snapshot.summary.global.total_nodes} localidades
           </span>
           <div className="divider-v" aria-hidden="true" />
+          <span className="snapshot-provenance" title="Proveniência do artefato publicado">
+            {snapshot.manifest.model_label} · dados até {snapshot.manifest.data_limit ?? 'indisponível'}
+          </span>
           <button
             id="open-event-form"
             type="button"
@@ -537,6 +541,8 @@ function App() {
             showEliteP10={showEliteP10}
             showCvliPoints={showCvliPoints}
             showMomentumCloud={showMomentumCloud}
+            momentumSpeed={momentumSpeed}
+            onMomentumSpeedChange={setMomentumSpeed}
             onSelectTerritory={(id) => {
               setSelectedId(id)
               setDetailTab('indicadores')
@@ -607,6 +613,17 @@ function App() {
                         <span>Exógenos</span>
                         <strong>{selectedTerritory?.recent_exogenous ?? selectedRisk.recent_exogenous ?? 0}</strong>
                       </div>
+                    </div>
+
+                    <div className="detail-copy">
+                      <h3>Validação da tendência observada</h3>
+                      <p>
+                        <strong>{(selectedTerritory?.trend_validation ?? selectedRisk.trend_validation)?.status ?? 'indeterminado'}</strong>
+                        {' · '}
+                        {(selectedTerritory?.trend_validation ?? selectedRisk.trend_validation)?.active_days_14 ?? 0} dias ativos em 14
+                        {' · '}
+                        {(selectedTerritory?.trend_validation ?? selectedRisk.trend_validation)?.evidence ?? 'Série temporal não disponível no snapshot.'}
+                      </p>
                     </div>
 
                     <div className="detail-copy">

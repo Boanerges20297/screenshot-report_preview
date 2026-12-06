@@ -1764,7 +1764,7 @@
   color: #f8fafc;
   box-shadow: 0 9px 28px rgba(0, 0, 0, 0.20);
   backdrop-filter: blur(12px);
-  pointer-events: none;
+  pointer-events: auto;
   font-family: 'Inter', system-ui, sans-serif;
 }
 
@@ -1783,6 +1783,44 @@
   border-radius: 50%;
   background: #f59e0b;
   box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.14);
+}
+
+.momentum-speed-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2rem;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  border-radius: 0.45rem;
+  background: var(--surface, #ffffff);
+  color: var(--muted, #475569);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.momentum-cloud-legend .momentum-speed-control {
+  width: 100%;
+  margin-top: 0.55rem;
+  justify-content: space-between;
+  border-color: rgba(148, 163, 184, 0.36);
+  background: rgba(15, 23, 42, 0.72);
+  color: #e2e8f0;
+}
+
+.momentum-cloud-legend .momentum-speed-control output {
+  color: #f8fafc;
+}
+
+.momentum-speed-control input {
+  width: 6.5rem;
+  accent-color: #0ea5e9;
+}
+
+.momentum-speed-control output {
+  min-width: 2.5rem;
+  color: var(--text, #0f172a);
+  font-variant-numeric: tabular-nums;
 }
 
 .momentum-cloud-legend-scale {

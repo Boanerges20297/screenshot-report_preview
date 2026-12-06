@@ -28,11 +28,11 @@
         "crítico": 3,
         "moderado": 5
       },
-      "nan": {
-        "alto": 0,
-        "baixo": 3034,
-        "crítico": 0,
-        "moderado": 0
+      "interior": {
+        "alto": 1,
+        "baixo": 15,
+        "crítico": 1,
+        "moderado": 3
       },
       "rmf": {
         "alto": 1,
@@ -84,6 +84,21 @@
           "ANTONIO BEZERRA",
           "VILA VELHA"
         ],
+        "p10": 0.3,
+        "p20": 0.15,
+        "p5": 0.4,
+        "ranking_top10": [
+          "JANGURUSSU",
+          "MONDUBIM",
+          "PASSARE",
+          "MESSEJANA",
+          "PREFEITO JOSE WALTER",
+          "BARRA DO CEARA",
+          "PRAIA DO FUTURO II",
+          "CAJAZEIRAS",
+          "GRANJA LISBOA",
+          "LAGOA REDONDA"
+        ],
         "recall10": 1.0,
         "recall20": 1.0,
         "recall5": 1.0,
@@ -99,6 +114,7 @@
           "MARACANAU",
           "PACATUBA",
           "PACAJUS",
+          "SAO GONCALO DO AMARANTE",
           "AQUIRAZ",
           "TRAIRI",
           "BEBERIBE",
@@ -254,6 +270,7 @@
           "MARACANAU",
           "PACATUBA",
           "PACAJUS",
+          "SAO GONCALO DO AMARANTE",
           "AQUIRAZ",
           "TRAIRI",
           "BEBERIBE",
@@ -299,7 +316,41 @@
           "PARACURU",
           "PINDORETAMA"
         ],
-        "recall10": 0.75,
+        "hits20": [
+          "CAUCAIA",
+          "MARACANAU",
+          "SAO GONCALO DO AMARANTE",
+          "AQUIRAZ",
+          "BEBERIBE",
+          "PACAJUS",
+          "EUSEBIO",
+          "PACATUBA",
+          "ITAITINGA",
+          "HORIZONTE"
+        ],
+        "hits5": [
+          "CAUCAIA",
+          "MARACANAU",
+          "SAO GONCALO DO AMARANTE",
+          "AQUIRAZ",
+          "BEBERIBE"
+        ],
+        "p10": 0.8,
+        "p20": 0.5263,
+        "p5": 1.0,
+        "ranking_top10": [
+          "CAUCAIA",
+          "MARACANAU",
+          "SAO GONCALO DO AMARANTE",
+          "AQUIRAZ",
+          "BEBERIBE",
+          "PACAJUS",
+          "EUSEBIO",
+          "CASCAVEL",
+          "PACATUBA",
+          "PARACURU"
+        ],
+        "recall10": 0.8,
         "recall20": 1.0,
         "recall5": 0.625,
         "total_events": 16,
@@ -882,7 +933,7 @@
           "peak_time_label": "Quinta-feira, entre 19hs e 00hs",
           "peak_weekday": "Quinta-feira",
           "region_type": "rmf",
-          "risk_score": 3.0,
+          "risk_score": 20.2,
           "status_label": "BAIXO"
         },
         {
@@ -912,8 +963,8 @@
           "name": "PINDORETAMA",
           "node_id": 3711,
           "peak_hours": "Entre 18hs e 23hs",
-          "peak_time_label": "Quarta-feira, entre 18hs e 23hs",
-          "peak_weekday": "Quarta-feira",
+          "peak_time_label": "Domingo, entre 18hs e 23hs",
+          "peak_weekday": "Domingo",
           "region_type": "rmf",
           "risk_score": 2.5,
           "status_label": "BAIXO"
@@ -1076,7 +1127,7 @@
       },
       "recent_cvli": 1,
       "recent_exogenous": 0,
-      "peak_hours": "Entre 18hs e 23hs",
+      "peak_hours": "Entre 13hs e 18hs",
       "faction": "CV",
       "tension_index": 65.8,
       "status": "CRÍTICO",
@@ -1652,7 +1703,7 @@
       },
       "recent_cvli": 0,
       "recent_exogenous": 0,
-      "peak_hours": "Entre 14hs e 19hs",
+      "peak_hours": "Entre 05hs e 10hs",
       "faction": "CV",
       "tension_index": 9.9,
       "status": "BAIXO",
@@ -2710,10 +2761,10 @@
       "recent_exogenous": 0,
       "peak_hours": "Entre 08hs e 13hs",
       "faction": "CV",
-      "tension_index": 2.2,
+      "tension_index": 2.9,
       "status": "BAIXO",
       "trend": "stable",
-      "summary": "Território em nível baixo. Tensão territorial atual em 2.20."
+      "summary": "Território em nível baixo. Tensão territorial atual em 2.90."
     },
     {
       "id": "fortaleza:MANOEL SATIRO",
@@ -2742,10 +2793,42 @@
       "recent_exogenous": 0,
       "peak_hours": "Entre 16hs e 21hs",
       "faction": "CV",
-      "tension_index": 2.0,
+      "tension_index": 2.1,
       "status": "BAIXO",
       "trend": "stable",
-      "summary": "Território em nível baixo. Tensão territorial atual em 2.00."
+      "summary": "Território em nível baixo. Tensão territorial atual em 2.10."
+    },
+    {
+      "id": "rmf:PINDORETAMA",
+      "node_id": 76,
+      "name": "PINDORETAMA",
+      "clean_name": "PINDORETAMA",
+      "region": "rmf",
+      "municipality": "PINDORETAMA",
+      "score": 2.1,
+      "rank_region": 11,
+      "rank_global": 60,
+      "momentum_7d": 0.0,
+      "momentum_14d": 0.0,
+      "trend_validation": {
+        "status": "sem_evidencia_recente",
+        "direction": "indeterminado",
+        "active_days_14": 0,
+        "sample_days": 14,
+        "short_delta_7d": 0,
+        "medium_delta_14d": 0,
+        "long_delta_30d": 0,
+        "window_agreement": 1,
+        "evidence": "contagem diária de CVLI por território; persistência mínima de 3 dias e concordância entre janelas de 7/14 dias"
+      },
+      "recent_cvli": 0,
+      "recent_exogenous": 0,
+      "peak_hours": "Entre 18hs e 23hs",
+      "faction": "CV",
+      "tension_index": 2.1,
+      "status": "BAIXO",
+      "trend": "stable",
+      "summary": "Território em nível baixo. Tensão territorial atual em 2.10."
     },
     {
       "id": "interior:CARIRE",
@@ -2900,7 +2983,7 @@
       },
       "recent_cvli": 0,
       "recent_exogenous": 0,
-      "peak_hours": "Entre 16hs e 21hs",
+      "peak_hours": "Entre 15hs e 20hs",
       "faction": "CV",
       "tension_index": 1.6,
       "status": "BAIXO",
@@ -3124,7 +3207,39 @@
       },
       "recent_cvli": 0,
       "recent_exogenous": 0,
-      "peak_hours": "Entre 17hs e 22hs",
+      "peak_hours": "Entre 15hs e 20hs",
+      "faction": "CV",
+      "tension_index": 0.9,
+      "status": "BAIXO",
+      "trend": "stable",
+      "summary": "Território em nível baixo. Tensão territorial atual em 0.90."
+    },
+    {
+      "id": "rmf:TRAIRI",
+      "node_id": 68,
+      "name": "TRAIRI",
+      "clean_name": "TRAIRI",
+      "region": "rmf",
+      "municipality": "TRAIRI",
+      "score": 0.8,
+      "rank_region": 14,
+      "rank_global": 69,
+      "momentum_7d": 0.0,
+      "momentum_14d": 0.0,
+      "trend_validation": {
+        "status": "sem_evidencia_recente",
+        "direction": "indeterminado",
+        "active_days_14": 0,
+        "sample_days": 14,
+        "short_delta_7d": 0,
+        "medium_delta_14d": 0,
+        "long_delta_30d": -1,
+        "window_agreement": 1,
+        "evidence": "contagem diária de CVLI por território; persistência mínima de 3 dias e concordância entre janelas de 7/14 dias"
+      },
+      "recent_cvli": 0,
+      "recent_exogenous": 0,
+      "peak_hours": "Entre 18hs e 23hs",
       "faction": "CV",
       "tension_index": 0.9,
       "status": "BAIXO",
@@ -68313,7 +68428,7 @@
       "tension_index": 0.0,
       "status": "BAIXO",
       "trend": "stable",
-      "summary": "Território em nível baixo."
+      "summary": "Território em nível baixo. Momentum de 14 dias em arrefecimento."
     }
   ]
 }
