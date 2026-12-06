@@ -1195,79 +1195,10 @@
         "parent_risk_level": "crítico",
         "parent_risk_score": 78.4,
         "parent_status": "CRÍTICO",
-        "rank": 10,
+        "rank": 11,
         "region": "fortaleza",
         "risk_score": 68.125,
         "score": 68.125,
-        "source_geometry_type": "Polygon"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -38.516276,
-              -3.855137
-            ],
-            [
-              -38.510067,
-              -3.855684
-            ],
-            [
-              -38.509688,
-              -3.855798
-            ],
-            [
-              -38.50961,
-              -3.855744
-            ],
-            [
-              -38.50951,
-              -3.855477
-            ],
-            [
-              -38.50917,
-              -3.854532
-            ],
-            [
-              -38.509187,
-              -3.854473
-            ],
-            [
-              -38.511944,
-              -3.853363
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "properties": {
-        "bairro": "JANGURUSSU",
-        "faction": "CV",
-        "generated_at": "2026-11-04T15:46:44.103489",
-        "geometry_type": "Polygon",
-        "is_centroid": false,
-        "is_tactical": true,
-        "local_street_pressure": 11.892,
-        "municipality": "Fortaleza",
-        "name": "ADEMIR MARTINS",
-        "nearby_streets": [
-          "ADEMIR MARTINS",
-          "CONJUNTO PATATIVA DO ASSARÉ",
-          "CASINHAS DO MARIA TOMASIA"
-        ],
-        "nearby_streets_count": 54,
-        "node_id": 11,
-        "parent_area": "JANGURUSSU",
-        "parent_risk_level": "crítico",
-        "parent_risk_score": 72.3,
-        "parent_status": "CRÍTICO",
-        "rank": 11,
-        "region": "fortaleza",
-        "risk_score": 67.088,
-        "score": 67.088,
         "source_geometry_type": "Polygon"
       },
       "type": "Feature"

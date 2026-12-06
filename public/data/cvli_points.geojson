@@ -1724,13 +1724,13 @@
         "cidade": "FORTALEZA",
         "data": "2026-09-20",
         "hora": "21:18:00",
-        "id": "4677965",
+        "id": "4677966",
         "idade": "",
         "local": "RUA UBATUBA",
         "region": "fortaleza",
         "related_ids": [
-          "4677965",
-          "4677966"
+          "4677966",
+          "4677965"
         ],
         "rua": "RUA UBATUBA",
         "sexo": "",
@@ -9190,7 +9190,7 @@
       "corrected_to_declared_city": 1,
       "discarded": 0,
       "city_mismatch": 0,
-      "outside_ceara": 2
+      "outside_ceara": 1
     }
   },
   "type": "FeatureCollection"
