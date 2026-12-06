@@ -1,3 +1,4 @@
+import { RISK_THRESHOLDS } from '../lib/riskBands'
 import { useState, useEffect, useRef } from 'react'
 import L from 'leaflet'
 import { normalizeLookupName, type GeoFeatureCollection } from '../lib/snapshot'
@@ -176,7 +177,7 @@ export function MapSearchBox({ map, polygons, onSelectTerritory, onFocusTerritor
             results.map((r, i) => (
               <div key={i} className="map-search-result-item" onClick={() => handleSelect(r)}>
                 {r.type === 'polygon' ? (
-                  <div className="search-icon-polygon" style={{ backgroundColor: r.score && r.score >= 51 ? '#fee2e2' : '#e0f2fe', color: r.score && r.score >= 51 ? '#dc2626' : '#0284c7' }}>
+                  <div className="search-icon-polygon" style={{ backgroundColor: r.score && r.score >= RISK_THRESHOLDS.high ? '#fee2e2' : '#e0f2fe', color: r.score && r.score >= RISK_THRESHOLDS.high ? '#dc2626' : '#0284c7' }}>
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
                   </div>
                 ) : (
@@ -189,7 +190,7 @@ export function MapSearchBox({ map, polygons, onSelectTerritory, onFocusTerritor
                   <span>{r.sublabel}</span>
                 </div>
                 {r.type === 'polygon' && r.score !== undefined && (
-                  <span className="search-result-score" style={{ color: r.score >= 51 ? '#dc2626' : '#64748b' }}>
+                  <span className="search-result-score" style={{ color: r.score >= RISK_THRESHOLDS.high ? '#dc2626' : '#64748b' }}>
                     {r.score.toFixed(0)}%
                   </span>
                 )}

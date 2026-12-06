@@ -12,6 +12,7 @@ import {
   type TerritoryDetail,
 } from './lib/snapshot'
 import './App.css'
+import { RISK_THRESHOLDS, riskBandForScore } from './lib/riskBands'
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
@@ -79,10 +80,7 @@ function countRiskBands(
       else if (s.includes('ALTO')) acc.alto += 1
       else if (s.includes('MODER')) acc.moderado += 1
       else if (s.includes('BAIX')) acc.baixo += 1
-      else if (item.score >= 71) acc.crítico += 1
-      else if (item.score >= 51) acc.alto += 1
-      else if (item.score >= 31) acc.moderado += 1
-      else acc.baixo += 1
+      else acc[riskBandForScore(item.score)] += 1
       return acc
     },
     { crítico: 0, alto: 0, moderado: 0, baixo: 0 },
@@ -91,9 +89,10 @@ function countRiskBands(
 
 /** Returns a CSS color variable name for the risk band */
 function riskBandColor(score: number): string {
-  if (score >= 71) return 'var(--critical)'
-  if (score >= 51) return 'var(--high)'
-  if (score >= 31) return 'var(--moderate)'
+  const band = riskBandForScore(score)
+  if (band === 'crítico') return 'var(--critical)'
+  if (band === 'alto') return 'var(--high)'
+  if (band === 'moderado') return 'var(--moderate)'
   return 'var(--low)'
 }
 
@@ -300,7 +299,7 @@ function App() {
   const selectedRisk = _selectedRisk
   const regionalCount = countRiskBands(regionalItems)
   const regionalLeader = topRegionalItems[0] ?? null
-  const regionalPriorityCount = regionalItems.filter((item) => item.score >= 31).length
+  const regionalPriorityCount = regionalItems.filter((item) => item.score >= RISK_THRESHOLDS.moderate).length
   const regionalCriticalCount = regionalCount.crítico ?? 0
   const regionalHighCount = regionalCount.alto ?? 0
   const saturationPct = regionalSummary?.total_nodes
@@ -374,7 +373,7 @@ function App() {
           icon="⚠"
           label="Territórios críticos"
           value={regionalCriticalCount}
-          sub={`faixa ≥ 71% de risco`}
+          sub={`faixa ≥ ${RISK_THRESHOLDS.critical} pontos`}
           barPct={(regionalCriticalCount / Math.max(regionalSummary?.total_nodes ?? 1, 1)) * 100}
           variant="critical"
           cardClass="kpi-critical"
@@ -383,7 +382,7 @@ function App() {
           icon="▲"
           label="Faixa alta"
           value={regionalHighCount}
-          sub={`territórios 51–70%`}
+          sub={`faixa ${RISK_THRESHOLDS.high}–${(RISK_THRESHOLDS.critical - 0.1).toFixed(1)} pontos`}
           barPct={(regionalHighCount / Math.max(regionalSummary?.total_nodes ?? 1, 1)) * 100}
           variant="high"
           cardClass="kpi-high"
@@ -392,7 +391,7 @@ function App() {
           icon="◉"
           label="Em alerta"
           value={regionalPriorityCount}
-          sub={`de ${regionalSummary?.total_nodes ?? 0} localidades acima de 31%`}
+          sub={`de ${regionalSummary?.total_nodes ?? 0} localidades a partir de ${RISK_THRESHOLDS.moderate} pontos`}
           barPct={saturationPct}
           variant="alert"
         />

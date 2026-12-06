@@ -1,3 +1,4 @@
+import { RISK_THRESHOLDS, riskBandForScore } from '../lib/riskBands'
 import { useState, useEffect, useRef, useMemo, type MutableRefObject } from 'react'
 import { GeoJSON, MapContainer, Pane, TileLayer, useMap, useMapEvents } from 'react-leaflet'
 import L from 'leaflet'
@@ -280,8 +281,9 @@ function topLayerStyle(feature: GeoFeature | undefined, riskById: Map<string, Ri
   const riskItem = riskById.get(territoryId)
   const score = riskItem?.score ?? Number(feature?.properties?.risk_score ?? feature?.properties?.risk_score_cvli ?? 0)
   const isSelected = territoryId === selectedId
-  const isHigh = score >= 51
-  const fillOpacity = score >= 71 ? 0.6 : score >= 51 ? 0.45 : score >= 31 ? 0.28 : 0.12
+  const isHigh = score >= RISK_THRESHOLDS.high
+  const band = riskBandForScore(score)
+  const fillOpacity = band === 'crítico' ? 0.6 : band === 'alto' ? 0.45 : band === 'moderado' ? 0.28 : 0.12
 
   return {
     color: isSelected ? '#ffffff' : isHigh ? '#ffffff' : '#999999',

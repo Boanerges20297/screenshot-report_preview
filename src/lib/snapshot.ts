@@ -1,3 +1,5 @@
+import { RISK_THRESHOLDS, riskBandForScore, riskColorForScore } from './riskBands'
+
 export type RegionKey = 'fortaleza' | 'rmf' | 'interior'
 
 export type DashboardSummary = {
@@ -163,20 +165,7 @@ function preferDisplayName(currentName: string, candidateName: string): string {
 }
 
 function riskBandForItem(item: RiskItem): 'crítico' | 'alto' | 'moderado' | 'baixo' {
-  const status = normalizeLookupName(item.status)
-  if (status.includes('CRIT')) {
-    return 'crítico'
-  }
-  if (status.includes('ALTO')) {
-    return 'alto'
-  }
-  if (status.includes('MODER')) {
-    return 'moderado'
-  }
-  if (status.includes('BAIX')) {
-    return 'baixo'
-  }
-  return item.score >= 71 ? 'crítico' : item.score >= 51 ? 'alto' : item.score >= 31 ? 'moderado' : 'baixo'
+  return riskBandForScore(item.score)
 }
 
 function normalizePolygonLookupName(value: string): string {
@@ -287,7 +276,7 @@ function buildSummary(items: RiskItem[]): DashboardSummary {
   return {
     global: {
       total_nodes: items.length,
-      active_locations: items.filter((item) => item.score >= 51).length,
+      active_locations: items.filter((item) => item.score >= RISK_THRESHOLDS.high).length,
       top_region: globalTop?.region ?? null,
       top_name: globalTop?.name ?? null,
       avg_risk: Number((items.reduce((total, item) => total + item.score, 0) / Math.max(items.length, 1)).toFixed(2)),
@@ -452,16 +441,7 @@ export function buildTerritoryId(region: RegionKey, name: string): string {
 }
 
 export function riskLevelColor(score: number): string {
-  if (score >= 71) {
-    return '#8B0000'
-  }
-  if (score >= 51) {
-    return '#E63946'
-  }
-  if (score >= 31) {
-    return '#F4A261'
-  }
-  return '#A8DADC'
+  return riskColorForScore(score)
 }
 
 export function factionColor(faction: string): string {
